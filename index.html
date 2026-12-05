@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#a50034"><meta name="description" content="Offline CrossCountry Voyager fleet and vehicle lookup"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="96x96" href="favicon-96.png"><title>XC Fleet Lookup</title><style>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#a50034"><meta name="description" content="Offline CrossCountry Voyager fleet and vehicle lookup"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="96x96" href="favicon-96.png"><title>XC Fleet Lookup</title><style>
 :root{--red:#a50034;--gold:#f3c64e;--ink:#20242a;--muted:#68717d;--line:#e4e6e9;--bg:#f4f5f7}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px system-ui,-apple-system,Segoe UI,sans-serif}.top{background:var(--red);color:white;padding:18px max(16px,env(safe-area-inset-left));padding-top:calc(16px + env(safe-area-inset-top));box-shadow:0 3px 10px #0002}.brand{display:flex;align-items:center;gap:12px}.logo{width:44px;height:44px;border:2px solid #ffffff80;border-radius:12px;display:grid;place-items:center;font-size:24px}.brand h1{font-size:21px;margin:0}.brand p{margin:2px 0 0;color:#ffffffc9;font-size:12px}.wrap{max-width:900px;margin:auto;padding:16px}.searchbox{background:white;border:1px solid var(--line);border-radius:16px;padding:14px;box-shadow:0 3px 12px #17202b0a}.searchbox input{width:100%;font:inherit;font-size:17px;padding:14px;border:1px solid #cfd3d8;border-radius:10px;outline-color:var(--red)}.filters{display:flex;gap:8px;margin-top:10px}.filters select{min-width:0;flex:1;padding:11px;border:1px solid #d4d7dc;border-radius:9px;background:white;font:inherit}.stats{display:flex;gap:8px;margin:13px 0;flex-wrap:wrap}.stat{background:#fff;border:1px solid var(--line);border-radius:11px;padding:9px 12px;flex:1;min-width:90px}.stat b{display:block;font-size:19px}.stat span{font-size:11px;color:var(--muted)}.hint{font-size:12px;color:var(--muted);margin:10px 2px}.results{display:grid;gap:11px}.unit{background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 2px 8px #17202b08}.unithead{padding:14px;display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer}.unithead strong{font-size:19px;color:var(--red)}.sub{font-size:12px;color:var(--muted);display:block;margin-top:2px}.pill{font-size:11px;background:#f1f2f4;padding:5px 8px;border-radius:30px;white-space:nowrap}.unitbody{padding:0 14px 14px;border-top:1px solid var(--line)}.notice{font-size:12px;color:#775400;background:#fff6d9;border:1px solid #f2df9f;padding:9px 10px;border-radius:9px;margin:12px 0}.formation{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:7px}.vehicle{border:1px solid var(--line);border-radius:9px;padding:10px;background:#fafafa}.vehicle b{display:block;font-size:16px}.vehicle small{display:block;color:var(--muted);font-size:11px;margin-top:3px}.vehicle em{font-style:normal;font-size:10px;color:#6c727b}.notes{font-size:12px;color:var(--muted);line-height:1.45;margin:12px 0 0}.empty{background:white;padding:25px;border-radius:12px;text-align:center;color:var(--muted)}.footer{text-align:center;color:var(--muted);font-size:11px;padding:24px 10px}.gold{color:#332600;background:var(--gold);border:0;border-radius:9px;padding:10px 13px;font-weight:700}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.actions button{cursor:pointer}.topline{display:flex;justify-content:space-between;align-items:center;gap:8px}.hidden{display:none!important}@media(min-width:650px){.results{grid-template-columns:1fr 1fr}.unit.expanded{grid-column:1/-1}}
 
 .note-area{width:100%;min-height:72px;padding:10px;border:1px solid #d4d7dc;border-radius:9px;font:inherit;box-sizing:border-box;margin:6px 0 10px;background:#fff;color:#222}
@@ -8,15 +8,45 @@
 .note-actions{display:flex;gap:8px;flex-wrap:wrap}
 .note-actions button{width:auto;flex:1;min-width:130px}
 .note-status{font-size:12px;color:#666;margin-top:8px}
+
+*{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea,select,button{-webkit-user-select:none;user-select:none}
+html,body{touch-action:pan-y}
+.vehicle[data-first="604"]{border-top:5px solid #f3c64e!important}
+.file-label{display:inline-flex;align-items:center;justify-content:center;padding:10px 14px;border-radius:9px;background:#a50034;color:#fff;font-weight:700;cursor:pointer}
+.note-panel label{display:block;margin:10px 0;font-size:13px}
+.note-panel input{display:block;width:100%;padding:11px;border:1px solid #ccd0d5;border-radius:9px;margin-top:5px;font:inherit}
+.vehicle{border-top:1px solid #e3e3e3}
 </style>
 </head><body>
 <header class="top"><div class="brand"><div class="logo">🚆</div><div><h1>XC Fleet Lookup</h1><p>CrossCountry rolling stock reference</p></div></div></header>
 <main class="wrap">
-<section class="searchbox"><input id="q" type="search" autocomplete="off" placeholder="Search unit or vehicle number e.g. 220001 / 60301" aria-label="Search fleet"><div class="filters"><select id="classFilter"><option value="all">All classes</option><option value="220">Class 220</option><option value="221">Class 221</option></select><select id="sort"><option value="unit">Sort by unit</option><option value="class">Sort by class</option></select></div></section>
+<section class="searchbox"><input id="q" type="text" inputmode="numeric" pattern="[0-9]*" autocomplete="off" placeholder="Enter unit or vehicle number" aria-label="Search fleet"><div class="filters"><select id="classFilter"><option value="all">All classes</option><option value="220">Class 220</option><option value="221">Class 221</option></select><select id="sort"><option value="unit">Sort by unit</option><option value="class">Sort by class</option></select></div></section>
 <div class="stats"><div class="stat"><b id="unitCount">70</b><span>Units</span></div><div class="stat"><b id="vehicleCount">312</b><span>Vehicle records</span></div><div class="stat"><b>2</b><span>Classes</span></div></div>
 <p class="hint">Search by unit number, vehicle number, coach letter, vehicle type or class. Tap a unit to view its formation.</p>
-<div class="topline"><strong id="resultLabel">Fleet register</strong><button class="gold" id="clear">Clear search</button></div>
+<div class="topline"><strong id="resultLabel">Fleet register</strong><div class="actions"><button class="gold" id="clear">Clear search</button><button class="gold" id="settingsBtn">⚙️ Settings</button></div></div>
 <div id="results" class="results" aria-live="polite"></div>
-<div class="footer">Saved fleet reference · Works offline after first load<br>Formation data is not live. Check current vehicle swaps before operational use.</div>
+<div class="footer">XC Fleet Lookup · Saved on this device · Available offline after first load</div>
+<section id="settingsPanel" class="searchbox hidden" style="margin-top:14px">
+<h2>⚙️ Settings</h2>
+<p class="hint">Manage fleet records, check note storage and refresh the app.</p>
+<div class="note-panel">
+<strong>Notes storage</strong>
+<p id="storageStatus" class="note-status">Checking local note storage…</p>
+<div class="note-actions"><button class="gold" id="checkStorage">Check notes storage</button><button class="gold" id="exportBackup">Export notes & fleet backup</button><label class="gold file-label">Import backup<input id="importBackup" type="file" accept="application/json" hidden></label></div>
+</div>
+<div class="note-panel">
+<strong>Add a new unit</strong>
+<label>Unit number<input id="addUnitId" inputmode="numeric" pattern="[0-9]*" placeholder="e.g. 220035"></label>
+<div class="filters"><select id="addUnitClass"><option value="220">Class 220</option><option value="221">Class 221</option></select><input id="addUnitCars" type="number" min="1" max="10" value="4" aria-label="Number of vehicles"></div>
+<button class="gold" id="addUnitBtn">Add unit</button>
+</div>
+<div class="note-panel">
+<strong>App maintenance</strong>
+<p class="hint">Reload the latest app files and clear the cached copy if an update has been installed.</p>
+<button class="gold" id="refreshApp">↻ Refresh app</button>
+</div>
+<p id="settingsMessage" class="note-status" aria-live="polite"></p>
+</section>
 </main>
 <script src="app.js"></script></body></html>
