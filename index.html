@@ -42,6 +42,14 @@ html,body{touch-action:pan-y}
 <button class="gold" id="addUnitBtn">Add unit</button>
 </div>
 <div class="note-panel">
+<strong>Add vehicle to fleet unit</strong>
+<label>Unit<select id="vehicleUnitSelect"></select></label>
+<label>Vehicle number<input id="settingsVehicleNumber" inputmode="numeric" pattern="[0-9]*" placeholder="e.g. 60435"></label>
+<div class="filters"><input id="settingsVehicleCoach" placeholder="Coach letter" maxlength="2"><input id="settingsVehiclePosition" type="number" min="1" placeholder="Position"></div>
+<label>Vehicle description<input id="settingsVehicleType" placeholder="e.g. Driving Motor First"></label>
+<button class="gold" id="addVehicleSettingsBtn">＋ Add vehicle to selected unit</button>
+</div>
+<div class="note-panel">
 <strong>App maintenance</strong>
 <p class="hint">Reload the latest app files and clear the cached copy if an update has been installed.</p>
 <button class="gold" id="refreshApp">↻ Refresh app</button>
