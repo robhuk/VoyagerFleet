@@ -17,6 +17,45 @@ html,body{touch-action:pan-y}
 .note-panel label{display:block;margin:10px 0;font-size:13px}
 .note-panel input{display:block;width:100%;padding:11px;border:1px solid #ccd0d5;border-radius:9px;margin-top:5px;font:inherit}
 .vehicle{border-top:1px solid #e3e3e3}
+
+body{background:linear-gradient(145deg,#f4f5f7 0%,#eceef2 100%)}
+.top{background:linear-gradient(115deg,#780027,#a50034 62%,#c21a4c);position:relative;overflow:hidden}
+.top:after{content:"";position:absolute;width:180px;height:180px;border:24px solid #ffffff12;border-radius:50%;right:-65px;top:-80px}
+.brand h1{letter-spacing:.2px}.logo{background:#ffffff18;box-shadow:inset 0 0 0 1px #ffffff18}
+.searchbox{box-shadow:0 8px 25px #24101a0c}
+.unit{border-radius:16px;transition:transform .16s,box-shadow .16s;border-left:4px solid #a50034}
+.unit:active{transform:scale(.99)}
+.unithead{min-height:76px;background:linear-gradient(110deg,#fff,#faf7f8)}
+.unithead strong{font-size:21px;letter-spacing:.4px}
+.pill{background:#f8e8ed;color:#8d0030;font-weight:700}
+.overlay{position:fixed;inset:0;z-index:1000;background:#10131bd9;backdrop-filter:blur(7px);display:flex;align-items:center;justify-content:center;padding:14px;padding-top:calc(14px + env(safe-area-inset-top))}
+.overlay.hidden{display:none!important}
+.popup{position:relative;width:min(720px,100%);max-height:92dvh;overflow:auto;background:#f8f8fa;border-radius:20px;box-shadow:0 22px 80px #0007;border:1px solid #ffffff55;padding:18px}
+.popup-title{display:flex;align-items:center;justify-content:space-between;gap:12px;background:linear-gradient(110deg,#87002b,#b0003b);color:#fff;margin:-18px -18px 16px;padding:16px 18px;border-radius:19px 19px 0 0}
+.popup-title h2{margin:0;font-size:19px}
+.popup-close{border:0;border-radius:50%;width:36px;height:36px;background:#ffffff22;color:inherit;font-size:18px;font-weight:700;cursor:pointer}
+.unit-popup{padding:0}
+.unit-popup #unitModalContent{padding:18px}
+.unit-hero{background:linear-gradient(120deg,#85002b,#b50040);color:white;border-radius:14px;padding:17px;margin-bottom:14px}
+.unit-hero h2{font-size:26px;margin:0 0 4px;letter-spacing:.5px}
+.unit-hero p{margin:0;color:#ffffffd6;font-weight:600}
+.vehicle-line{background:white;border:1px solid #e4e4e8;border-radius:11px;padding:12px;margin:8px 0;box-shadow:0 2px 7px #00000008}
+.vehicle-line.first-class{border-top:7px solid #f3c64e}
+.vehicle-line strong{display:block;color:#a50034;font-size:16px}
+.vehicle-line .vehicle-desc{font-size:13px;font-weight:600;color:#333;margin-top:3px}
+.vehicle-line .pvn-label{font-size:10px;letter-spacing:.7px;color:#777;font-weight:800;margin-top:10px}
+.vehicle-line textarea,.unit-note-area{width:100%;min-height:58px;border:1px solid #d6d8dd;border-radius:9px;padding:10px;font:inherit;background:#fff;color:#20242a;margin-top:5px}
+.attribute-card{background:white;border:1px solid #e4e4e8;border-radius:13px;padding:13px;margin-top:13px}
+.attribute-card h3{font-size:13px;text-transform:uppercase;letter-spacing:.7px;color:#7b0028;margin:0 0 10px}
+.choice-row{display:flex;flex-wrap:wrap;gap:12px}
+.choice-row label{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:600}
+.choice-row input{accent-color:#a50034;width:18px;height:18px}
+.unit-note-area{min-height:85px}
+.popup-action{width:100%;margin-top:13px;padding:13px;font-size:15px}
+.settings-popup .note-panel{background:white}
+.settings-popup h2{color:white}
+.settings-popup .popup-close{color:white}
+@media(max-width:500px){.overlay{padding:8px}.popup{max-height:94dvh;border-radius:16px}.unit-popup #unitModalContent{padding:13px}.unit-hero h2{font-size:23px}}
 </style>
 </head><body>
 <header class="top"><div class="brand"><div class="logo">🚆</div><div><h1>XC Fleet Lookup</h1><p>CrossCountry rolling stock reference</p></div></div></header>
@@ -27,8 +66,8 @@ html,body{touch-action:pan-y}
 <div class="topline"><strong id="resultLabel">Fleet register</strong><div class="actions"><button class="gold" id="clear">Clear search</button><button class="gold" id="settingsBtn">⚙️ Settings</button></div></div>
 <div id="results" class="results" aria-live="polite"></div>
 <div class="footer">XC Fleet Lookup · Saved on this device · Available offline after first load</div>
-<section id="settingsPanel" class="searchbox hidden" style="margin-top:14px">
-<h2>⚙️ Settings</h2>
+<div id="settingsOverlay" class="overlay hidden" aria-hidden="true"><section id="settingsPanel" class="popup settings-popup">
+<div class="popup-title"><h2>⚙️ App Settings</h2><button class="popup-close" id="closeSettings" aria-label="Close settings">✕</button></div>
 <p class="hint">Manage fleet records, check note storage and refresh the app.</p>
 <div class="note-panel">
 <strong>Notes storage</strong>
@@ -55,6 +94,7 @@ html,body{touch-action:pan-y}
 <button class="gold" id="refreshApp">↻ Refresh app</button>
 </div>
 <p id="settingsMessage" class="note-status" aria-live="polite"></p>
-</section>
+</section></div>
+<div id="unitOverlay" class="overlay hidden" aria-hidden="true"><section class="popup unit-popup"><button class="popup-close" id="closeUnit" aria-label="Close">✕</button><div id="unitModalContent"></div></section></div>
 </main>
 <script src="app.js"></script></body></html>
