@@ -1,0 +1,2907 @@
+{
+  "schemaVersion": 1,
+  "classes": [
+    {
+      "id": "220",
+      "name": "Class 220 Voyager",
+      "cars": 4,
+      "operator": "CrossCountry",
+      "notes": "Four-car Voyager"
+    },
+    {
+      "id": "221",
+      "name": "Class 221 Super Voyager",
+      "cars": 5,
+      "operator": "CrossCountry",
+      "notes": "Four- and five-car Super Voyager formations"
+    }
+  ],
+  "units": [
+    {
+      "id": "220001",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60301",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60701",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60201",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60401",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220002",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60302",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60702",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60202",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60402",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220003",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60303",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60703",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60203",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60403",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220004",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60304",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60704",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60204",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60404",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220005",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60305",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60705",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60205",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60405",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220006",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60306",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60706",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60206",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60406",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220007",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60307",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60707",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60207",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60407",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220008",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60308",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60708",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60208",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60408",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220009",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60309",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60709",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60209",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60409",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220010",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60310",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60710",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60210",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60410",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220011",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60311",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60711",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60211",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60411",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220012",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60312",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60712",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60212",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60412",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220013",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60313",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60713",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60213",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60413",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220014",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60314",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60714",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60214",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60414",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220015",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60315",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60715",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60215",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60415",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220016",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60316",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60716",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60216",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60416",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220017",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60317",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60717",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60217",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60417",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220018",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60318",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60718",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60218",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60418",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220019",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60319",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60719",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60219",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60419",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220020",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60320",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60720",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60220",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60420",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220021",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60321",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60721",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60221",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60421",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220022",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60322",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60722",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60222",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60422",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220023",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60323",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60723",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60223",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60423",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220024",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60324",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60724",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60224",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60424",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220025",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60325",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60725",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60225",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60425",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220026",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60326",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60726",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60226",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60426",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220027",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60327",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60727",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60227",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60427",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220028",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60328",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60728",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60228",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60428",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220029",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60329",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60729",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60229",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60429",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220030",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60330",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60730",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60230",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60430",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220031",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60331",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60731",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60231",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60431",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220032",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60332",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60732",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60232",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60432",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220033",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60333",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60733",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60233",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60433",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "220034",
+      "classId": "220",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60334",
+          "type": "Driving Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60734",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60234",
+          "type": "Motor Standard",
+          "status": "reference"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60434",
+          "type": "Driving Motor First",
+          "status": "reference"
+        }
+      ],
+      "notes": "Baseline vehicle sequence from ICRS UK Rolling Stock sample register (2018). Update if a vehicle has been swapped."
+    },
+    {
+      "id": "221107",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60357",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60757",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60857",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60957",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60457",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221108",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60358",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60758",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60858",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60958",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60458",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221109",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60359",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60759",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60859",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60959",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60459",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221110",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60360",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60760",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60860",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60960",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60460",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221111",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60361",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60761",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60861",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60961",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60461",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221112",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60362",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60762",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60862",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60962",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60462",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221113",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60363",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60763",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60863",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60963",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60463",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221114",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60364",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60764",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60864",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60964",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60464",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221115",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60365",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60765",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60865",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60965",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60465",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221116",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60366",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60766",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60866",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60966",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60466",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221117",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60367",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60767",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60867",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60967",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60467",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221118",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60368",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60768",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60868",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60968",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60468",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221119",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60369",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60769",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60869",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60969",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60469",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221120",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60370",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60770",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60870",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60970",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60470",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221121",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60371",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60771",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60871",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60971",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60471",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221122",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60372",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60772",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60872",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60972",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60472",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221123",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60373",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60773",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60873",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60973",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60473",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221124",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60374",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60774",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60874",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60974",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60474",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221125",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60375",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60775",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60875",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60975",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60475",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221126",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60376",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60776",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60876",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60976",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60476",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221127",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60377",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60777",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60877",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60977",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60477",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221128",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60378",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60778",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60878",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60978",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60478",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221129",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60379",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60779",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60879",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60979",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60479",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221130",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60380",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60780",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60880",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60980",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60480",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221131",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60381",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60781",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60881",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60981",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60481",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221132",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60382",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60782",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60882",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60982",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60482",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221133",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60383",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60783",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60883",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60983",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60483",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221134",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60384",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60784",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60884",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60984",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60484",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221135",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60385",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60785",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60885",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60985",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60485",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221136",
+      "classId": "221",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60386",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60786",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60986",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60486",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221137",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60387",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60787",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60887",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60987",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60487",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221138",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60388",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60788",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60888",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60988",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60488",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221139",
+      "classId": "221",
+      "cars": 5,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60389",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60789",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "B",
+          "position": 4,
+          "number": "60889",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60989",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 5,
+          "number": "60489",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221140",
+      "classId": "221",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60390",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60790",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60990",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60490",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221141",
+      "classId": "221",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60391",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60791",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60991",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60491",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    },
+    {
+      "id": "221144",
+      "classId": "221",
+      "cars": 4,
+      "status": "In service",
+      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "vehicles": [
+        {
+          "coach": "F",
+          "position": 1,
+          "number": "60394",
+          "type": "Driving Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "D",
+          "position": 2,
+          "number": "60794",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "C",
+          "position": 3,
+          "number": "60994",
+          "type": "Motor Standard",
+          "status": "provisional"
+        },
+        {
+          "coach": "A",
+          "position": 4,
+          "number": "60494",
+          "type": "Driving Motor First",
+          "status": "provisional"
+        }
+      ],
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+    }
+  ],
+  "updatedAt": "2026-12-05",
+  "seedNote": "Initial reference dataset. Formation status is shown per unit; verify provisional or historical details before operational use."
+}

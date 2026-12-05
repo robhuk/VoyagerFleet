@@ -1,0 +1,14 @@
+XC FLEET LOOKUP
+
+Standalone, offline-capable CrossCountry rolling-stock lookup PWA.
+
+Contents:
+- index.html: app interface
+- app.js: search and formation display
+- fleet-register-seed.json: fleet data copied from fleet-register-seed.json in ShiftXCDiary PWA v1.3.472
+- manifest.json and service-worker.js: install/offline support
+
+Dataset summary: 70 units (34 Class 220 and 36 Class 221), 312 vehicle records.
+Class 220 records are marked reference formations based on the source app notes. Class 221 records are marked provisional in the source data. The app preserves these status labels and notes. This is not a live fleet feed; verify current formations and vehicle swaps before operational use.
+
+To use: extract the ZIP and host the folder on HTTPS (e.g. GitHub Pages). Open index.html; after first load, the service worker caches the app for offline use. Install from the browser menu where supported.
