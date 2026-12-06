@@ -18,3 +18,10 @@ Version 2.7 updates:
 - Shop catering reference now lists the actual 607xx vehicle number(s) in the selected unit.
 - Large luggage storage reference now lists the actual 603xx vehicle number(s) in the selected unit.
 - Unit notes display as readable text with an Edit notes button; empty units show 'No notes about this unit'.
+
+
+Version 2.8 updates:
+- Added a guided Add a unit form with six-digit validation, class selection and automatic default vehicle count.
+- Added a Remove a unit selector with a clear confirmation step.
+- Removing a unit also removes its vehicle entries and unit/vehicle notes from local storage.
+- Unit selectors refresh after adding, removing or importing fleet data.
