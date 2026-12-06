@@ -12,3 +12,9 @@ Dataset summary: 70 units (34 Class 220 and 36 Class 221), 312 vehicle records.
 Class 220 records are marked reference formations based on the source app notes. Class 221 records are marked provisional in the source data. The app preserves these status labels and notes. This is not a live fleet feed; verify current formations and vehicle swaps before operational use.
 
 To use: extract the ZIP and host the folder on HTTPS (e.g. GitHub Pages). Open index.html; after first load, the service worker caches the app for offline use. Install from the browser menu where supported.
+
+
+Version 2.7 updates:
+- Shop catering reference now lists the actual 607xx vehicle number(s) in the selected unit.
+- Large luggage storage reference now lists the actual 603xx vehicle number(s) in the selected unit.
+- Unit notes display as readable text with an Edit notes button; empty units show 'No notes about this unit'.
