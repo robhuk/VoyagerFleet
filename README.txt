@@ -25,3 +25,11 @@ Version 2.8 updates:
 - Added a Remove a unit selector with a clear confirmation step.
 - Removing a unit also removes its vehicle entries and unit/vehicle notes from local storage.
 - Unit selectors refresh after adding, removing or importing fleet data.
+
+
+Version 3.0 fleet defaults:
+- Units 221107–221118 default to Shop service and Old XC livery.
+- All other units default to Trolley service.
+- Existing locally saved fleet records receive this default mapping once on first launch after update.
+- Newly added units receive the matching defaults automatically.
+- Users can still change catering and livery manually.
