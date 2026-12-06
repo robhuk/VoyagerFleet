@@ -1352,7 +1352,10 @@
           "status": "provisional"
         }
       ],
-      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use.",
+      "catering": {
+        "shop": true
+      }
     },
     {
       "id": "221108",
@@ -1397,7 +1400,10 @@
           "status": "provisional"
         }
       ],
-      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use.",
+      "catering": {
+        "shop": true
+      }
     },
     {
       "id": "221109",
@@ -1442,7 +1448,10 @@
           "status": "provisional"
         }
       ],
-      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use.",
+      "catering": {
+        "shop": true
+      }
     },
     {
       "id": "221110",
@@ -1487,7 +1496,10 @@
           "status": "provisional"
         }
       ],
-      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use.",
+      "catering": {
+        "shop": true
+      }
     },
     {
       "id": "221111",
@@ -1532,7 +1544,10 @@
           "status": "provisional"
         }
       ],
-      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use.",
+      "catering": {
+        "shop": true
+      }
     },
     {
       "id": "221112",
@@ -1577,7 +1592,10 @@
           "status": "provisional"
         }
       ],
-      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use.",
+      "catering": {
+        "shop": true
+      }
     },
     {
       "id": "221113",
@@ -1622,7 +1640,10 @@
           "status": "provisional"
         }
       ],
-      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use.",
+      "catering": {
+        "shop": true
+      }
     },
     {
       "id": "221114",
@@ -1667,7 +1688,10 @@
           "status": "provisional"
         }
       ],
-      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use.",
+      "catering": {
+        "shop": true
+      }
     },
     {
       "id": "221115",
@@ -1712,7 +1736,10 @@
           "status": "provisional"
         }
       ],
-      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use.",
+      "catering": {
+        "shop": true
+      }
     },
     {
       "id": "221116",
@@ -1757,7 +1784,10 @@
           "status": "provisional"
         }
       ],
-      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use.",
+      "catering": {
+        "shop": true
+      }
     },
     {
       "id": "221117",
@@ -1802,7 +1832,10 @@
           "status": "provisional"
         }
       ],
-      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use.",
+      "catering": {
+        "shop": true
+      }
     },
     {
       "id": "221118",
@@ -1847,7 +1880,10 @@
           "status": "provisional"
         }
       ],
-      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use."
+      "notes": "Provisional coach-number pattern. Confirm against current unit formation before operational use.",
+      "catering": {
+        "shop": true
+      }
     },
     {
       "id": "221119",
