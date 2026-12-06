@@ -39,7 +39,24 @@ body{background:linear-gradient(145deg,#f4f5f7 0%,#eceef2 100%)}
 .unit-hero{background:linear-gradient(120deg,#85002b,#b50040);color:white;border-radius:14px;padding:17px;margin-bottom:14px}
 .unit-hero h2{font-size:26px;margin:0 0 4px;letter-spacing:.5px}
 .unit-hero p{margin:0;color:#ffffffd6;font-weight:600}
-.vehicle-line{background:white;border:1px solid #e4e4e8;border-radius:11px;padding:12px;margin:8px 0;box-shadow:0 2px 7px #00000008}
+.vehicle-line{background:white;border:1px solid #e4e4e8;border-radius:11px;padding:0;margin:8px 0;box-shadow:0 2px 7px #00000008;overflow:hidden}
+.vehicle-line summary{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px;cursor:pointer;list-style:none}
+.vehicle-line summary::-webkit-details-marker{display:none}
+.vehicle-line summary:after{content:'＋';font-size:19px;font-weight:800;color:#a50034;flex:none}
+.vehicle-line[open] summary:after{content:'−'}
+.vehicle-summary-main{min-width:0;display:block}
+.vehicle-line strong{display:block;color:#a50034;font-size:16px}
+.vehicle-line .vehicle-desc{display:block;font-size:13px;font-weight:600;color:#333;margin-top:3px}
+.vehicle-note-indicator{font-size:11px;font-weight:700;color:#777;text-align:right;flex:none}
+.vehicle-note-content{padding:0 12px 12px}
+.saved-note-text{white-space:pre-wrap;margin:4px 0 10px;font-size:14px;line-height:1.45;color:#252a30}
+.empty-note-text{margin:4px 0 10px;color:#858b93;font-size:13px;font-style:italic}
+.note-edit-btn,.note-add-btn,.note-cancel-btn{border:1px solid #d9dce1;background:#fff;color:#a50034;border-radius:8px;padding:8px 12px;font:700 12px system-ui;cursor:pointer}
+.note-add-btn{background:#fff8e4;border-color:#f0d47b;color:#7b0028}
+.vehicle-note-editor{width:100%;min-height:80px;border:1px solid #d6d8dd;border-radius:9px;padding:10px;font:inherit;background:#fff;color:#20242a;resize:vertical}
+.vehicle-note-actions{display:flex;gap:8px;margin-top:8px}
+.vehicle-note-actions button{min-width:86px}
+.vehicle-line.first-class{border-top:7px solid #f3c64e}
 .vehicle-line.first-class{border-top:7px solid #f3c64e}
 .vehicle-line strong{display:block;color:#a50034;font-size:16px}
 .vehicle-line .vehicle-desc{font-size:13px;font-weight:600;color:#333;margin-top:3px}
