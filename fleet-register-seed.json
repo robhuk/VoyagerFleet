@@ -22,13 +22,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60301",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -49,7 +49,7 @@
           "coach": "A",
           "position": 4,
           "number": "60401",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -60,13 +60,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60302",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -87,7 +87,7 @@
           "coach": "A",
           "position": 4,
           "number": "60402",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -98,13 +98,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60303",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -125,7 +125,7 @@
           "coach": "A",
           "position": 4,
           "number": "60403",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -136,13 +136,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60304",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -163,7 +163,7 @@
           "coach": "A",
           "position": 4,
           "number": "60404",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -174,13 +174,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60305",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -201,7 +201,7 @@
           "coach": "A",
           "position": 4,
           "number": "60405",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -212,13 +212,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60306",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -239,7 +239,7 @@
           "coach": "A",
           "position": 4,
           "number": "60406",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -250,13 +250,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60307",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -277,7 +277,7 @@
           "coach": "A",
           "position": 4,
           "number": "60407",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -288,13 +288,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60308",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -315,7 +315,7 @@
           "coach": "A",
           "position": 4,
           "number": "60408",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -326,13 +326,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60309",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -353,7 +353,7 @@
           "coach": "A",
           "position": 4,
           "number": "60409",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -364,13 +364,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60310",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -391,7 +391,7 @@
           "coach": "A",
           "position": 4,
           "number": "60410",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -402,13 +402,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60311",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -429,7 +429,7 @@
           "coach": "A",
           "position": 4,
           "number": "60411",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -440,13 +440,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60312",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -467,7 +467,7 @@
           "coach": "A",
           "position": 4,
           "number": "60412",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -478,13 +478,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60313",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -505,7 +505,7 @@
           "coach": "A",
           "position": 4,
           "number": "60413",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -516,13 +516,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60314",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -543,7 +543,7 @@
           "coach": "A",
           "position": 4,
           "number": "60414",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -554,13 +554,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60315",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -581,7 +581,7 @@
           "coach": "A",
           "position": 4,
           "number": "60415",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -592,13 +592,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60316",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -619,7 +619,7 @@
           "coach": "A",
           "position": 4,
           "number": "60416",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -630,13 +630,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60317",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -657,7 +657,7 @@
           "coach": "A",
           "position": 4,
           "number": "60417",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -668,13 +668,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60318",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -695,7 +695,7 @@
           "coach": "A",
           "position": 4,
           "number": "60418",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -706,13 +706,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60319",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -733,7 +733,7 @@
           "coach": "A",
           "position": 4,
           "number": "60419",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -744,13 +744,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60320",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -771,7 +771,7 @@
           "coach": "A",
           "position": 4,
           "number": "60420",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -782,13 +782,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60321",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -809,7 +809,7 @@
           "coach": "A",
           "position": 4,
           "number": "60421",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -820,13 +820,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60322",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -847,7 +847,7 @@
           "coach": "A",
           "position": 4,
           "number": "60422",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -858,13 +858,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60323",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -885,7 +885,7 @@
           "coach": "A",
           "position": 4,
           "number": "60423",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -896,13 +896,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60324",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -923,7 +923,7 @@
           "coach": "A",
           "position": 4,
           "number": "60424",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -934,13 +934,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60325",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -961,7 +961,7 @@
           "coach": "A",
           "position": 4,
           "number": "60425",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -972,13 +972,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60326",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -999,7 +999,7 @@
           "coach": "A",
           "position": 4,
           "number": "60426",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -1010,13 +1010,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60327",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -1037,7 +1037,7 @@
           "coach": "A",
           "position": 4,
           "number": "60427",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -1048,13 +1048,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60328",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -1075,7 +1075,7 @@
           "coach": "A",
           "position": 4,
           "number": "60428",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -1086,13 +1086,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60329",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -1113,7 +1113,7 @@
           "coach": "A",
           "position": 4,
           "number": "60429",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -1124,13 +1124,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60330",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -1151,7 +1151,7 @@
           "coach": "A",
           "position": 4,
           "number": "60430",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -1162,13 +1162,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60331",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -1189,7 +1189,7 @@
           "coach": "A",
           "position": 4,
           "number": "60431",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -1200,13 +1200,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60332",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -1227,7 +1227,7 @@
           "coach": "A",
           "position": 4,
           "number": "60432",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -1238,13 +1238,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60333",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -1265,7 +1265,7 @@
           "coach": "A",
           "position": 4,
           "number": "60433",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -1276,13 +1276,13 @@
       "classId": "220",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Reference formation \u2014 verify against current vehicle swaps",
+      "formationStatus": "Reference formation — verify against current vehicle swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60334",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "reference"
         },
         {
@@ -1303,7 +1303,7 @@
           "coach": "A",
           "position": 4,
           "number": "60434",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "reference"
         }
       ],
@@ -1314,13 +1314,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60357",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -1348,7 +1348,7 @@
           "coach": "A",
           "position": 5,
           "number": "60457",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -1359,13 +1359,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60358",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -1393,7 +1393,7 @@
           "coach": "A",
           "position": 5,
           "number": "60458",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -1404,13 +1404,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60359",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -1438,7 +1438,7 @@
           "coach": "A",
           "position": 5,
           "number": "60459",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -1449,13 +1449,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60360",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -1483,7 +1483,7 @@
           "coach": "A",
           "position": 5,
           "number": "60460",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -1494,13 +1494,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60361",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -1528,7 +1528,7 @@
           "coach": "A",
           "position": 5,
           "number": "60461",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -1539,13 +1539,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60362",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -1573,7 +1573,7 @@
           "coach": "A",
           "position": 5,
           "number": "60462",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -1584,13 +1584,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60363",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -1618,7 +1618,7 @@
           "coach": "A",
           "position": 5,
           "number": "60463",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -1629,13 +1629,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60364",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -1663,7 +1663,7 @@
           "coach": "A",
           "position": 5,
           "number": "60464",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -1674,13 +1674,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60365",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -1708,7 +1708,7 @@
           "coach": "A",
           "position": 5,
           "number": "60465",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -1719,13 +1719,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60366",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -1753,7 +1753,7 @@
           "coach": "A",
           "position": 5,
           "number": "60466",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -1764,13 +1764,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60367",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -1798,7 +1798,7 @@
           "coach": "A",
           "position": 5,
           "number": "60467",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -1809,13 +1809,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60368",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -1843,7 +1843,7 @@
           "coach": "A",
           "position": 5,
           "number": "60468",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -1854,13 +1854,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60369",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -1888,7 +1888,7 @@
           "coach": "A",
           "position": 5,
           "number": "60469",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -1899,13 +1899,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60370",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -1933,7 +1933,7 @@
           "coach": "A",
           "position": 5,
           "number": "60470",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -1944,13 +1944,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60371",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -1978,7 +1978,7 @@
           "coach": "A",
           "position": 5,
           "number": "60471",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -1989,13 +1989,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60372",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -2023,7 +2023,7 @@
           "coach": "A",
           "position": 5,
           "number": "60472",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -2034,13 +2034,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60373",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -2068,7 +2068,7 @@
           "coach": "A",
           "position": 5,
           "number": "60473",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -2079,13 +2079,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60374",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -2113,7 +2113,7 @@
           "coach": "A",
           "position": 5,
           "number": "60474",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -2124,13 +2124,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60375",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -2158,7 +2158,7 @@
           "coach": "A",
           "position": 5,
           "number": "60475",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -2169,13 +2169,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60376",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -2203,7 +2203,7 @@
           "coach": "A",
           "position": 5,
           "number": "60476",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -2214,13 +2214,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60377",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -2248,7 +2248,7 @@
           "coach": "A",
           "position": 5,
           "number": "60477",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -2259,13 +2259,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60378",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -2293,7 +2293,7 @@
           "coach": "A",
           "position": 5,
           "number": "60478",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -2304,13 +2304,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60379",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -2338,7 +2338,7 @@
           "coach": "A",
           "position": 5,
           "number": "60479",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -2349,13 +2349,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60380",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -2383,7 +2383,7 @@
           "coach": "A",
           "position": 5,
           "number": "60480",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -2394,13 +2394,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60381",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -2428,7 +2428,7 @@
           "coach": "A",
           "position": 5,
           "number": "60481",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -2439,13 +2439,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60382",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -2473,7 +2473,7 @@
           "coach": "A",
           "position": 5,
           "number": "60482",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -2484,13 +2484,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60383",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -2518,7 +2518,7 @@
           "coach": "A",
           "position": 5,
           "number": "60483",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -2529,13 +2529,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60384",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -2563,7 +2563,7 @@
           "coach": "A",
           "position": 5,
           "number": "60484",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -2574,13 +2574,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60385",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -2608,7 +2608,7 @@
           "coach": "A",
           "position": 5,
           "number": "60485",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -2619,13 +2619,13 @@
       "classId": "221",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60386",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -2646,7 +2646,7 @@
           "coach": "A",
           "position": 4,
           "number": "60486",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -2657,13 +2657,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60387",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -2691,7 +2691,7 @@
           "coach": "A",
           "position": 5,
           "number": "60487",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -2702,13 +2702,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60388",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -2736,7 +2736,7 @@
           "coach": "A",
           "position": 5,
           "number": "60488",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -2747,13 +2747,13 @@
       "classId": "221",
       "cars": 5,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60389",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -2781,7 +2781,7 @@
           "coach": "A",
           "position": 5,
           "number": "60489",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -2792,13 +2792,13 @@
       "classId": "221",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60390",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -2819,7 +2819,7 @@
           "coach": "A",
           "position": 4,
           "number": "60490",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -2830,13 +2830,13 @@
       "classId": "221",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60391",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -2857,7 +2857,7 @@
           "coach": "A",
           "position": 4,
           "number": "60491",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
@@ -2868,13 +2868,13 @@
       "classId": "221",
       "cars": 4,
       "status": "In service",
-      "formationStatus": "Provisional \u2014 confirm vehicle numbers and any swaps",
+      "formationStatus": "Provisional — confirm vehicle numbers and any swaps",
       "vehicles": [
         {
           "coach": "F",
           "position": 1,
           "number": "60394",
-          "type": "Driving Motor Standard",
+          "type": "DMSL",
           "status": "provisional"
         },
         {
@@ -2895,7 +2895,7 @@
           "coach": "A",
           "position": 4,
           "number": "60494",
-          "type": "Driving Motor First",
+          "type": "DMF",
           "status": "provisional"
         }
       ],
