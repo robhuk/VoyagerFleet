@@ -33,3 +33,11 @@ Version 3.0 fleet defaults:
 - Existing locally saved fleet records receive this default mapping once on first launch after update.
 - Newly added units receive the matching defaults automatically.
 - Users can still change catering and livery manually.
+
+
+Version 3.1 updates:
+- Replaced the top-right save shortcut with a refresh button.
+- Removed redundant Save unit details button; unit catering and livery settings autosave.
+- Changed Catering style to Catering type and made Trolley service / Shop service mutually exclusive radio choices.
+- Coach B, C and D are labelled (MS) Motor standard; existing local fleet data receives a one-time migration.
+- Backup export remains available in Settings.
